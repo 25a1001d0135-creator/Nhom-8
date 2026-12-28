@@ -1,2 +1,2 @@
-# Nhom-8
-Nhom8-BTL-Phan-tich-thiet-ke-he-thong
+# Nhom8-BTL-Phan-tich-thiet-ke-he-thong
+BTL
